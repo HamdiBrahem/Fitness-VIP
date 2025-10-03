@@ -1,0 +1,211 @@
+Height (cm),Weight (kg),Age,Gender,Training Level,Goals,Nutrition Plan
+170,70,25,Male,Intermediate,Weight loss,Low-carb diet
+160,55,30,Female,Beginner,Muscle gain,High-protein diet
+185,90,40,Male,Advanced,Strength,Balanced diet with high protein
+175,65,35,Female,Intermediate,Weight loss,Low-carb diet
+168,75,28,Male,Intermediate,Muscle gain,High-protein diet
+155,50,22,Female,Beginner,Strength,Balanced diet with high protein
+180,85,45,Male,Advanced,Weight loss,Low-carb diet
+162,60,32,Female,Intermediate,Muscle gain,High-protein diet
+170,70,27,Male,Beginner,Muscle gain,High-protein diet
+175,80,38,Female,Advanced,Strength,Balanced diet with high protein
+165,67,29,Male,Intermediate,Weight loss,Low-carb diet
+158,53,33,Female,Beginner,Muscle gain,High-protein diet
+182,92,42,Male,Advanced,Strength,Balanced diet with high protein
+173,68,36,Female,Intermediate,Weight loss,Low-carb diet
+170,78,31,Male,Intermediate,Muscle gain,High-protein diet
+160,48,25,Female,Beginner,Strength,Balanced diet with high protein
+178,82,47,Male,Advanced,Weight loss,Low-carb diet
+167,63,34,Female,Intermediate,Muscle gain,High-protein diet
+172,72,28,Male,Beginner,Muscle gain,High-protein diet
+177,75,39,Female,Advanced,Strength,Balanced diet with high protein
+169,66,26,Male,Intermediate,Weight loss,Low-carb diet
+163,57,31,Female,Beginner,Muscle gain,High-protein diet
+188,96,50,Male,Advanced,Strength,Balanced diet with high protein
+177,73,41,Female,Intermediate,Weight loss,Low-carb diet
+169,80,34,Male,Intermediate,Muscle gain,High-protein diet
+164,54,29,Female,Beginner,Strength,Balanced diet with high protein
+182,98,48,Male,Advanced,Weight loss,Low-carb diet
+173,69,40,Female,Intermediate,Muscle gain,High-protein diet
+178,77,35,Male,Beginner,Muscle gain,High-protein diet
+181,87,46,Female,Advanced,Strength,Balanced diet with high protein
+174,70,31,Male,Intermediate,Weight loss,Low-carb diet
+166,58,36,Female,Beginner,Muscle gain,High-protein diet
+190,100,51,Male,Advanced,Strength,Balanced diet with high protein
+180,80,43,Female,Intermediate,Weight loss,Low-carb diet
+172,85,37,Male,Intermediate,Muscle gain,High-protein diet
+167,55,32,Female,Beginner,Strength,Balanced diet with high protein
+184,98,52,Male,Advanced,Weight loss,Low-carb diet
+175,71,42,Female,Intermediate,Muscle gain,High-protein diet
+180,78,34,Male,Beginner,Muscle gain,High-protein diet
+182,89,47,Female,Advanced,Strength,Balanced diet with high protein
+177,74,34,Male,Intermediate,Weight loss,Low-carb diet
+169,60,39,Female,Beginner,Muscle gain,High-protein diet
+191,106,52,Male,Advanced,Strength,Balanced diet with high protein
+182,82,45,Female,Intermediate,Weight loss,Low-carb diet
+173,87,38,Male,Intermediate,Muscle gain,High-protein diet
+168,56,33,Female,Beginner,Strength,Balanced diet with high protein
+185,98,53,Male,Advanced,Weight loss,Low-carb diet
+176,75,43,Female,Intermediate,Muscle gain,High-protein diet
+179,79,35,Male,Beginner,Muscle gain,High-protein diet
+183,91,48,Female,Advanced,Strength,Balanced diet with high protein
+177,74,34,Male,Intermediate,Weight loss,Low-carb diet
+169,60,39,Female,Beginner,Muscle gain,High-protein diet
+191,106,52,Male,Advanced,Strength,Balanced diet with high protein
+182,82,45,Female,Intermediate,Weight loss,Low-carb diet
+173,87,38,Male,Intermediate,Muscle gain,High-protein diet
+168,56,33,Female,Beginner,Strength,Balanced diet with high protein
+185,98,53,Male,Advanced,Weight loss,Low-carb diet
+176,75,43,Female,Intermediate,Muscle gain,High-protein diet
+179,79,35,Male,Beginner,Muscle gain,High-protein diet
+183,91,48,Female,Advanced,Strength,Balanced diet with high protein
+177,74,34,Male,Intermediate,Weight loss,Low-carb diet
+169,60,39,Female,Beginner,Muscle gain,High-protein diet
+191,106,52,Male,Advanced,Strength,Balanced diet with high protein
+182,82,45,Female,Intermediate,Weight loss,Low-carb diet
+173,87,38,Male,Intermediate,Muscle gain,High-protein diet
+168,56,33,Female,Beginner,Strength,Balanced diet with high protein
+185,98,53,Male,Advanced,Weight loss,Low-carb diet
+176,75,43,Female,Intermediate,Muscle gain,High-protein diet
+179,79,35,Male,Beginner,Muscle gain,High-protein diet
+183,91,48,Female,Advanced,Strength,Balanced diet with high protein
+177,74,34,Male,Intermediate,Weight loss,Low-carb diet
+169,60,39,Female,Beginner,Muscle gain,High-protein diet
+191,106,52,Male,Advanced,Strength,Balanced diet with high protein
+182,82,45,Female,Intermediate,Weight loss,Low-carb diet
+173,87,38,Male,Intermediate,Muscle gain,High-protein diet
+168,56,33,Female,Beginner,Strength,Balanced diet with high protein
+185,98,53,Male,Advanced,Weight loss,Low-carb diet
+176,75,43,Female,Intermediate,Muscle gain,High-protein diet
+179,79,35,Male,Beginner,Muscle gain,High-protein diet
+183,91,48,Female,Advanced,Strength,Balanced diet with high protein
+177,74,34,Male,Intermediate,Weight loss,Low-carb diet
+169,60,39,Female,Beginner,Muscle gain,High-protein diet
+191,106,52,Male,Advanced,Strength,Balanced diet with high protein
+182,82,45,Female,Intermediate,Weight loss,Low-carb diet
+173,87,38,Male,Intermediate,Muscle gain,High-protein diet
+168,56,33,Female,Beginner,Strength,Balanced diet with high protein
+185,98,53,Male,Advanced,Weight loss,Low-carb diet
+176,75,43,Female,Intermediate,Muscle gain,High-protein diet
+179,79,35,Male,Beginner,Muscle gain,High-protein diet
+183,91,48,Female,Advanced,Strength,Balanced diet with high protein
+177,74,34,Male,Intermediate,Weight loss,Low-carb diet
+169,60,39,Female,Beginner,Muscle gain,High-protein diet
+191,106,52,Male,Advanced,Strength,Balanced diet with high protein
+182,82,45,Female,Intermediate,Weight loss,Low-carb diet
+173,87,38,Male,Intermediate,Muscle gain,High-protein diet
+168,56,33,Female,Beginner,Strength,Balanced diet with high protein
+185,98,53,Male,Advanced,Weight loss,Low-carb diet
+176,75,43,Female,Intermediate,Muscle gain,High-protein diet
+179,79,35,Male,Beginner,Muscle gain,High-protein diet
+183,91,48,Female,Advanced,Strength,Balanced diet with high protein
+177,74,34,Male,Intermediate,Weight loss,Low-carb diet
+169,60,39,Female,Beginner,Muscle gain,High-protein diet
+191,106,52,Male,Advanced,Strength,Balanced diet with high protein
+182,82,45,Female,Intermediate,Weight loss,Low-carb diet
+173,87,38,Male,Intermediate,Muscle gain,High-protein diet
+168,56,33,Female,Beginner,Strength,Balanced diet with high protein
+185,98,53,Male,Advanced,Weight loss,Low-carb diet
+176,75,43,Female,Intermediate,Muscle gain,High-protein diet
+179,79,35,Male,Beginner,Muscle gain,High-protein diet
+183,91,48,Female,Advanced,Strength,Balanced diet with high protein
+168,68,27,Male,Intermediate,Weight loss,Low-carb diet
+172,76,31,Female,Beginner,Muscle gain,High-protein diet
+183,88,37,Male,Advanced,Strength,Balanced diet with high protein
+179,70,33,Female,Intermediate,Weight loss,Low-carb diet
+176,82,29,Male,Intermediate,Muscle gain,High-protein diet
+165,55,24,Female,Beginner,Strength,Balanced diet with high protein
+178,84,40,Male,Advanced,Weight loss,Low-carb diet
+170,62,26,Female,Intermediate,Muscle gain,High-protein diet
+173,73,32,Male,Beginner,Muscle gain,High-protein diet
+181,78,36,Female,Advanced,Strength,Balanced diet with high protein
+164,60,28,Male,Intermediate,Weight loss,Low-carb diet
+171,67,29,Female,Beginner,Muscle gain,High-protein diet
+185,90,41,Male,Advanced,Strength,Balanced diet with high protein
+177,74,34,Female,Intermediate,Weight loss,Low-carb diet
+169,72,30,Male,Intermediate,Muscle gain,High-protein diet
+163,53,25,Female,Beginner,Strength,Balanced diet with high protein
+180,86,42,Male,Advanced,Weight loss,Low-carb diet
+168,65,31,Female,Intermediate,Muscle gain,High-protein diet
+174,76,33,Male,Beginner,Muscle gain,High-protein diet
+183,81,39,Female,Advanced,Strength,Balanced diet with high protein
+167,63,27,Male,Intermediate,Weight loss,Low-carb diet
+162,59,28,Female,Beginner,Muscle gain,High-protein diet
+187,94,42,Male,Advanced,Strength,Balanced diet with high protein
+179,69,35,Female,Intermediate,Weight loss,Low-carb diet
+171,75,31,Male,Intermediate,Muscle gain,High-protein diet
+160,50,24,Female,Beginner,Strength,Balanced diet with high protein
+186,92,43,Male,Advanced,Weight loss,Low-carb diet
+175,78,37,Female,Intermediate,Muscle gain,High-protein diet
+172,71,34,Male,Beginner,Muscle gain,High-protein diet
+181,85,40,Female,Advanced,Strength,Balanced diet with high protein
+168,67,28,Male,Intermediate,Weight loss,Low-carb diet
+163,55,29,Female,Beginner,Muscle gain,High-protein diet
+189,96,43,Male,Advanced,Strength,Balanced diet with high protein
+178,68,36,Female,Intermediate,Weight loss,Low-carb diet
+170,74,32,Male,Intermediate,Muscle gain,High-protein diet
+158,48,23,Female,Beginner,Strength,Balanced diet with high protein
+184,90,44,Male,Advanced,Weight loss,Low-carb diet
+177,77,38,Female,Intermediate,Muscle gain,High-protein diet
+173,70,35,Male,Beginner,Muscle gain,High-protein diet
+182,83,41,Female,Advanced,Strength,Balanced diet with high protein
+169,68,29,Male,Intermediate,Weight loss,Low-carb diet
+165,58,30,Female,Beginner,Muscle gain,High-protein diet
+191,98,44,Male,Advanced,Strength,Balanced diet with high protein
+180,72,37,Female,Intermediate,Weight loss,Low-carb diet
+172,76,33,Male,Intermediate,Muscle gain,High-protein diet
+159,52,25,Female,Beginner,Strength,Balanced diet with high protein
+186,94,45,Male,Advanced,Weight loss,Low-carb diet
+178,79,39,Female,Intermediate,Muscle gain,High-protein diet
+175,73,36,Male,Beginner,Muscle gain,High-protein diet
+183,87,42,Female,Advanced,Strength,Balanced diet with high protein
+167,65,30,Male,Intermediate,Weight loss,Low-carb diet
+162,57,31,Female,Beginner,Muscle gain,High-protein diet
+190,100,45,Male,Advanced,Strength,Balanced diet with high protein
+179,75,38,Female,Intermediate,Weight loss,Low-carb diet
+171,78,34,Male,Intermediate,Muscle gain,High-protein diet
+157,50,26,Female,Beginner,Strength,Balanced diet with high protein
+185,96,46,Male,Advanced,Weight loss,Low-carb diet
+177,80,40,Female,Intermediate,Muscle gain,High-protein diet
+174,72,37,Male,Beginner,Muscle gain,High-protein diet
+182,86,43,Female,Advanced,Strength,Balanced diet with high protein
+168,66,31,Male,Intermediate,Weight loss,Low-carb diet
+164,59,32,Female,Beginner,Muscle gain,High-protein diet
+188,102,46,Male,Advanced,Strength,Balanced diet with high protein
+177,71,39,Female,Intermediate,Weight loss,Low-carb diet
+169,77,35,Male,Intermediate,Muscle gain,High-protein diet
+160,54,27,Female,Beginner,Strength,Balanced diet with high protein
+184,98,47,Male,Advanced,Weight loss,Low-carb diet
+176,78,41,Female,Intermediate,Muscle gain,High-protein diet
+171,76,32,Male,Intermediate,Weight loss,Low-carb diet
+166,62,28,Female,Beginner,Muscle gain,High-protein diet
+187,92,38,Male,Advanced,Strength,Balanced diet with high protein
+176,70,34,Female,Intermediate,Weight loss,Low-carb diet
+173,80,30,Male,Intermediate,Muscle gain,High-protein diet
+161,52,26,Female,Beginner,Strength,Balanced diet with high protein
+184,88,42,Male,Advanced,Weight loss,Low-carb diet
+169,64,29,Female,Intermediate,Muscle gain,High-protein diet
+174,75,33,Male,Beginner,Muscle gain,High-protein diet
+182,82,38,Female,Advanced,Strength,Balanced diet with high protein
+167,68,28,Male,Intermediate,Weight loss,Low-carb diet
+164,58,29,Female,Beginner,Muscle gain,High-protein diet
+189,94,39,Male,Advanced,Strength,Balanced diet with high protein
+178,72,35,Female,Intermediate,Weight loss,Low-carb diet
+172,78,31,Male,Intermediate,Muscle gain,High-protein diet
+160,50,25,Female,Beginner,Strength,Balanced diet with high protein
+185,90,43,Male,Advanced,Weight loss,Low-carb diet
+177,76,36,Female,Intermediate,Muscle gain,High-protein diet
+175,74,34,Male,Beginner,Muscle gain,High-protein diet
+183,85,40,Female,Advanced,Strength,Balanced diet with high protein
+170,72,30,Male,Intermediate,Weight loss,Low-carb diet
+165,60,27,Female,Beginner,Muscle gain,High-protein diet
+190,96,40,Male,Advanced,Strength,Balanced diet with high protein
+180,74,37,Female,Intermediate,Weight loss,Low-carb diet
+173,79,32,Male,Intermediate,Muscle gain,High-protein diet
+158,48,24,Female,Beginner,Strength,Balanced diet with high protein
+186,92,44,Male,Advanced,Weight loss,Low-carb diet
+179,78,38,Female,Intermediate,Muscle gain,High-protein diet
+176,73,35,Male,Beginner,Muscle gain,High-protein diet
+182,84,41,Female,Advanced,Strength,Balanced diet with high protein
+168,70,29,Male,Intermediate,Weight loss,Low-carb diet
+163,56,30,Female,Beginner,Muscle gain,High-protein diet
